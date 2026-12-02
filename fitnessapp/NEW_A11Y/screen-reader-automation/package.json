@@ -1,0 +1,19 @@
+{
+  "name": "screen-reader-automation",
+  "version": "1.0.0",
+  "description": "BrowserStack Screen Reader Automation — TalkBack (Android) & VoiceOver (iOS) executor demos",
+  "scripts": {
+    "test:android": "npx wdio run wdio.conf.js",
+    "test:ios": "npx wdio run wdio.conf.js --spec ios/tests/voiceover.test.js"
+  },
+  "dependencies": {
+    "@wdio/browserstack-service": "^8.0.0",
+    "@wdio/cli": "^8.0.0",
+    "@wdio/local-runner": "^8.0.0",
+    "@wdio/mocha-framework": "^8.0.0",
+    "@wdio/spec-reporter": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
